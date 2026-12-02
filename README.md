@@ -13,6 +13,8 @@
 ERP & e-shop integration specialist from Sokolov, Czech Republic.<br/>
 I make e-shops and accounting systems talk to each other, so nobody has to retype an order ever again.
 
+<a href="https://dave.pivoneers.eu/en/"><b>dave.pivoneers.eu</b></a> – custom websites and web apps, selected work and contact
+
 </div>
 
 <!-- ============================ EN ============================ -->
@@ -83,6 +85,8 @@ I build software with AI: Claude Code driven by my own skills, MCP servers and c
 <br/>
 
 ### O mně
+
+Weby a webové aplikace na zakázku, ukázky práce a kontakt: **[dave.pivoneers.eu](https://dave.pivoneers.eu/)**
 
 Jsem nezávislý specialista na integrace s praktickými zkušenostmi s propojováním e-shopů s ERP a účetními systémy za účelem automatizace přenosu dat, aby objednávky, faktury a další data putovala mezi systémy bez ručního přepisování. Patří k tomu XML feedy, ODBC a SQL transformace, logika DPH (včetně OSS), mapování plateb a doprav mezi systémy, které se málokdy shodnou, a nasazení u zákazníka včetně řešení problémů.
 
